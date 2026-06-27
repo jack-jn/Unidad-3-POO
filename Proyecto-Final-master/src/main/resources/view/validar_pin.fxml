@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="pe.edu.upeu.controller.ValidarPinController"
+            prefWidth="420"
+            prefHeight="320"
+            style="-fx-background-color:white;">
+
+    <children>
+
+        <VBox spacing="15"
+              alignment="CENTER"
+              AnchorPane.topAnchor="20"
+              AnchorPane.leftAnchor="20"
+              AnchorPane.rightAnchor="20"
+              AnchorPane.bottomAnchor="20">
+
+            <children>
+
+                <Label text="🔒 CONFIRMACIÓN DE ENTREGA"
+                       style="-fx-font-size:22px;
+                              -fx-font-weight:bold;
+                              -fx-text-fill:#2563EB;"/>
+
+                <Separator/>
+
+                <Label fx:id="lblCodigo"
+                       text="Código:"
+                       style="-fx-font-size:15px;
+                              -fx-font-weight:bold;"/>
+
+                <Label fx:id="lblRemitente"
+                       text="Remitente:"/>
+
+                <Label fx:id="lblDestinatario"
+                       text="Destinatario:"/>
+
+                <Label text="Ingrese el PIN de recojo"
+                       style="-fx-font-size:15px;
+                              -fx-font-weight:bold;"/>
+
+                <PasswordField fx:id="txtPin"
+                               promptText="PIN de recojo"
+                               prefWidth="220"/>
+
+                <HBox spacing="15"
+                      alignment="CENTER">
+
+                    <children>
+
+                        <Button text="✔ Verificar"
+                                prefWidth="120"
+                                onAction="#verificar"
+                                style="-fx-background-color:#16A34A;
+                                       -fx-text-fill:white;
+                                       -fx-font-weight:bold;"/>
+
+                        <Button text="✖ Cancelar"
+                                prefWidth="120"
+                                onAction="#cancelar"
+                                style="-fx-background-color:#DC2626;
+                                       -fx-text-fill:white;
+                                       -fx-font-weight:bold;"/>
+
+                    </children>
+
+                </HBox>
+
+            </children>
+
+        </VBox>
+
+    </children>
+
+</AnchorPane>

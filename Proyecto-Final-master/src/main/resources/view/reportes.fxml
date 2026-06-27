@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="pe.edu.upeu.controller.ReportesController"
+            style="-fx-background-color:#F8FAFC;">
+
+    <children>
+
+        <VBox spacing="20"
+              layoutX="20"
+              layoutY="20"
+              AnchorPane.topAnchor="20"
+              AnchorPane.leftAnchor="20"
+              AnchorPane.rightAnchor="20"
+              AnchorPane.bottomAnchor="20"
+
+              style="-fx-background-color:white;
+                     -fx-background-radius:20;
+                     -fx-border-color:#059669;
+                     -fx-border-width:3;
+                     -fx-border-radius:20;
+                     -fx-padding:25;">
+
+            <children>
+
+                <Label text="📑 REPORTES DEL SISTEMA"
+                       style="-fx-font-size:32px;
+                              -fx-font-weight:bold;
+                              -fx-text-fill:#059669;" />
+
+                <Label text="Resumen general de encomiendas"
+                       style="-fx-font-size:14px;" />
+
+                <HBox spacing="30">
+
+                    <children>
+
+                        <!-- PANEL IZQUIERDO -->
+                        <VBox spacing="15" prefWidth="320">
+
+                            <HBox spacing="10">
+
+                                <VBox spacing="5"
+                                      prefWidth="140"
+                                      style="-fx-background-color:#DBEAFE;
+                     -fx-background-radius:15;
+                     -fx-padding:15;">
+
+                                    <Label text="📦 TOTAL"/>
+                                    <Label fx:id="lblTotal"
+                                           text="0"
+                                           style="-fx-font-size:28px;
+                          -fx-font-weight:bold;"/>
+                                </VBox>
+
+                                <VBox spacing="5"
+                                      prefWidth="140"
+                                      style="-fx-background-color:#DCFCE7;
+                     -fx-background-radius:15;
+                     -fx-padding:15;">
+
+                                    <Label text="👥 CLIENTES"/>
+                                    <Label fx:id="lblClientes"
+                                           text="0"
+                                           style="-fx-font-size:28px;
+                          -fx-font-weight:bold;"/>
+                                </VBox>
+
+                            </HBox>
+
+                            <HBox spacing="10">
+
+                                <VBox spacing="5"
+                                      prefWidth="140"
+                                      style="-fx-background-color:#FEF3C7;
+                     -fx-background-radius:15;
+                     -fx-padding:15;">
+
+                                    <Label text="⏳ PENDIENTES"/>
+                                    <Label fx:id="lblPendientes"
+                                           text="0"
+                                           style="-fx-font-size:28px;
+                          -fx-font-weight:bold;"/>
+                                </VBox>
+
+                                <VBox spacing="5"
+                                      prefWidth="140"
+                                      style="-fx-background-color:#DBEAFE;
+                     -fx-background-radius:15;
+                     -fx-padding:15;">
+
+                                    <Label text="🚚 EN CAMINO"/>
+                                    <Label fx:id="lblEnCamino"
+                                           text="0"
+                                           style="-fx-font-size:28px;
+                          -fx-font-weight:bold;"/>
+                                </VBox>
+
+                            </HBox>
+
+                            <HBox spacing="10">
+
+                                <VBox spacing="5"
+                                      prefWidth="140"
+                                      style="-fx-background-color:#DCFCE7;
+                     -fx-background-radius:15;
+                     -fx-padding:15;">
+
+                                    <Label text="✅ ENTREGADAS"/>
+                                    <Label fx:id="lblEntregadas"
+                                           text="0"
+                                           style="-fx-font-size:28px;
+                          -fx-font-weight:bold;"/>
+                                </VBox>
+
+                                <VBox spacing="5"
+                                      prefWidth="140"
+                                      style="-fx-background-color:#FEE2E2;
+                     -fx-background-radius:15;
+                     -fx-padding:15;">
+
+                                    <Label text="❌ CANCELADAS"/>
+                                    <Label fx:id="lblCanceladas"
+                                           text="0"
+                                           style="-fx-font-size:28px;
+                          -fx-font-weight:bold;"/>
+                                </VBox>
+
+                            </HBox>
+
+                            <VBox spacing="5"
+                                  style="-fx-background-color:#ECFDF5;
+                 -fx-background-radius:15;
+                 -fx-padding:15;">
+
+                                <Label text="💰 INGRESOS TOTALES"/>
+
+                                <Label fx:id="lblIngresos"
+                                       text="S/. 0.00"
+                                       style="-fx-font-size:30px;
+                      -fx-font-weight:bold;
+                      -fx-text-fill:#059669;"/>
+
+                            </VBox>
+
+                        </VBox>
+
+                        <!-- PANEL DERECHO -->
+                        <VBox spacing="10">
+
+                            <children>
+
+                                <Label text="📊 ESTADO DE ENCOMIENDAS"
+                                       style="-fx-font-size:20px;
+                                              -fx-font-weight:bold;
+                                              -fx-text-fill:#2563EB;" />
+
+                                <BarChart fx:id="barChartEstados"
+                                          prefWidth="850"
+                                          prefHeight="500">
+
+                                    <xAxis>
+                                        <CategoryAxis />
+                                    </xAxis>
+
+                                    <yAxis>
+                                        <NumberAxis />
+                                    </yAxis>
+
+                                </BarChart>
+
+                            </children>
+
+                        </VBox>
+
+                    </children>
+
+                </HBox>
+
+            </children>
+
+        </VBox>
+
+    </children>
+
+</AnchorPane>

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane style="-fx-background-color:#F3F6FB;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pe.edu.upeu.controller.ConfiguracionController">
+
+    <top>
+        <VBox spacing="8" style="-fx-background-color:white;                      -fx-padding:25;                      -fx-effect:dropshadow(gaussian, rgba(0,0,0,0.12),12,0,0,4);">
+
+            <children>
+                <Label style="-fx-font-size:30;                               -fx-font-weight:bold;                               -fx-text-fill:#4F46E5;" text="⚙ CONFIGURACIÓN DEL SISTEMA" />
+
+                <Label style="-fx-font-size:14;                               -fx-text-fill:#64748B;" text="Administre la información general del sistema." />
+            </children>
+        </VBox>
+    </top>
+
+    <center>
+
+        <VBox spacing="25" style="-fx-padding:25;">
+
+            <children>
+
+                <HBox spacing="25">
+
+                    <children>
+
+                        <VBox prefHeight="358.0" prefWidth="520" spacing="12" style="-fx-background-color:white;                                      -fx-background-radius:18;                                      -fx-padding:25;                                      -fx-effect:dropshadow(gaussian, rgba(0,0,0,0.12),12,0,0,4);">
+
+                            <children>
+
+                                <Label style="-fx-font-size:20;                                               -fx-font-weight:bold;                                               -fx-text-fill:#2563EB;" text="🏢 DATOS DE LA EMPRESA" />
+
+                                <Separator />
+
+                                <Label text="Nombre de la empresa" />
+                                <TextField fx:id="txtEmpresa" />
+
+                                <Label text="RUC" />
+                                <TextField fx:id="txtRuc" />
+
+                                <Label text="Teléfono" />
+                                <TextField fx:id="txtTelefono" />
+
+                                <Label text="Correo" />
+                                <TextField fx:id="txtCorreo" />
+
+                                <Label text="Dirección" />
+                                <TextArea fx:id="txtDireccion" prefRowCount="4" wrapText="true" />
+
+                            </children>
+
+                        </VBox>
+
+                        <VBox prefWidth="420" spacing="15" style="-fx-background-color:white;                                      -fx-background-radius:18;                                      -fx-padding:25;                                      -fx-effect:dropshadow(gaussian, rgba(0,0,0,0.12),12,0,0,4);">
+
+                            <children>
+
+                                <Label style="-fx-font-size:20;                                               -fx-font-weight:bold;                                               -fx-text-fill:#059669;" text="💰 TARIFAS DE ENVÍO" />
+
+                                <Separator />
+
+                                <GridPane hgap="15" vgap="18">
+
+                                    <children>
+
+                                        <Label text="0 - 5 Kg" GridPane.rowIndex="0" />
+                                        <TextField fx:id="txtTarifa5" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                                        <Label text="6 - 20 Kg" GridPane.rowIndex="1" />
+                                        <TextField fx:id="txtTarifa20" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                                        <Label text="21 - 50 Kg" GridPane.rowIndex="2" />
+                                        <TextField fx:id="txtTarifa50" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                                        <Label text="Más de 50 Kg" GridPane.rowIndex="3" />
+                                        <TextField fx:id="txtTarifaMayor" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                                    </children>
+                           <columnConstraints>
+                              <ColumnConstraints />
+                              <ColumnConstraints />
+                           </columnConstraints>
+                           <rowConstraints>
+                              <RowConstraints />
+                              <RowConstraints />
+                              <RowConstraints />
+                              <RowConstraints />
+                           </rowConstraints>
+
+                                </GridPane>
+
+                                <Region VBox.vgrow="ALWAYS" />
+
+                                <Button onAction="#guardar" prefHeight="45" prefWidth="250" style="-fx-background-color:#2563EB;                                                -fx-text-fill:white;                                                -fx-font-size:15;                                                -fx-font-weight:bold;                                                -fx-background-radius:10;" text="💾 Guardar Configuración" />
+
+                            </children>
+
+                        </VBox>
+
+                    </children>
+
+                </HBox>
+
+                <VBox prefWidth="966.0" spacing="20" style="-fx-background-color:white;                              -fx-background-radius:18;                              -fx-padding:25;                              -fx-effect:dropshadow(gaussian, rgba(0,0,0,0.12),12,0,0,4);">
+
+                    <children>
+
+                        <Label style="-fx-font-size:20;                                       -fx-font-weight:bold;                                       -fx-text-fill:#F97316;" text="🚚 GESTIÓN DE VEHÍCULOS" />
+
+                        <Separator />
+
+                        <HBox spacing="25">
+
+                            <children>
+
+                                <ListView fx:id="lvVehiculos" prefHeight="47.0" prefWidth="380" />
+
+                                <VBox prefHeight="143.0" prefWidth="180.0" spacing="15">
+
+                                    <children>
+
+                                        <Label text="Nuevo vehículo" />
+
+                                        <TextField fx:id="txtNuevoVehiculo" promptText="Ej. Tráiler" />
+      
+                                        <Button onAction="#agregarVehiculo" prefWidth="180" style="-fx-background-color:#10B981;                                                        -fx-text-fill:white;                                                        -fx-font-weight:bold;" text="➕ Agregar" />
+
+                                    </children>
+
+                                </VBox>
+
+                                  <Button onAction="#eliminarVehiculo" prefWidth="180" style="-fx-background-color:#EF4444;                                                        -fx-text-fill:white;                                                        -fx-font-weight:bold;" text="🗑 Eliminar" />
+
+                            </children>
+
+                        </HBox>
+
+                    </children>
+
+                </VBox>
+
+            </children>
+
+        </VBox>
+
+    </center>
+
+</BorderPane>

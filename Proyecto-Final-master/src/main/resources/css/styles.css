@@ -1,0 +1,91 @@
+.root{
+    -fx-font-family: "Segoe UI";
+}
+
+/* Menú lateral */
+.sidebar{
+    -fx-background-color: #1E293B;
+}
+
+/* Título */
+.titulo{
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+/* Botones */
+.button{
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.button:hover{
+    -fx-opacity: 0.9;
+}
+
+/* Tabla */
+.table-view{
+    -fx-background-radius: 10;
+}
+
+.table-view .column-header{
+    -fx-background-color: #2563EB;
+}
+
+.table-view .column-header .label{
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.root{
+    -fx-font-family: "Segoe UI";
+}
+
+/* Botones */
+.button{
+    -fx-background-color: #2563EB;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.button:hover{
+    -fx-background-color: #1D4ED8;
+}
+
+/* Tabla */
+.table-view{
+    -fx-background-radius: 10;
+}
+
+.table-view .column-header{
+    -fx-background-color: #1E293B;
+}
+
+.table-view .column-header .label{
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* Campos de texto */
+.text-field{
+    -fx-background-radius: 8;
+}
+
+/* ComboBox */
+.combo-box{
+    -fx-background-radius: 8;
+}
+
+.chart {
+    -fx-background-color: white;
+}
+
+.chart-plot-background {
+    -fx-background-color: white;
+}
+
+.chart-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}

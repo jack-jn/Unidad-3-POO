@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="pe.edu.upeu.controller.SeguimientoController">
+
+    <children>
+
+        <VBox spacing="12"
+              AnchorPane.topAnchor="20"
+              AnchorPane.leftAnchor="20"
+              AnchorPane.rightAnchor="20">
+
+            <Label text="SEGUIMIENTO DE ENCOMIENDA"
+                   style="-fx-font-size:24px;
+                          -fx-font-weight:bold;" />
+
+            <TextField fx:id="txtCodigo"
+                       promptText="Código de encomienda"/>
+
+            <TextField fx:id="txtPin"
+                       promptText="PIN de recojo"/>
+
+            <Button text="Buscar"
+                    onAction="#buscar"/>
+
+            <Separator/>
+
+            <Label fx:id="lblEstado"
+                   style="-fx-font-size:24px;
+              -fx-font-weight:bold;" />
+
+            <Label fx:id="lblCodigo"/>
+            <Label fx:id="lblPin"/>
+
+            <Separator/>
+
+            <Label fx:id="lblRemitente"/>
+            <Label fx:id="lblDestinatario"/>
+            <Label fx:id="lblOrigen"/>
+            <Label fx:id="lblDestino"/>
+            <Label fx:id="lblVehiculo"/>
+            <Label fx:id="lblFecha"/>
+
+        </VBox>
+
+    </children>
+
+</AnchorPane>

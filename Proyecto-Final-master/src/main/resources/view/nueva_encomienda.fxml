@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="pe.edu.upeu.controller.NuevaEncomiendaController">
+
+    <children>
+
+        <VBox spacing="15"
+              prefWidth="850"
+              AnchorPane.topAnchor="15"
+              AnchorPane.leftAnchor="15"
+              AnchorPane.rightAnchor="15">
+
+            <children>
+
+                <Label text="📦 REGISTRO DE ENCOMIENDAS"
+                       style="-fx-font-size:26px;
+              -fx-font-weight:bold;
+              -fx-text-fill:#0F4C81;" />
+
+                <TextField fx:id="txtCodigo"
+                           editable="false"
+                           promptText="Código"/>
+
+                <TitledPane text="DATOS DEL REMITENTE"
+                            expanded="true">
+
+                    <content>
+
+                        <HBox spacing="10">
+
+                            <children>
+
+                                <TextField fx:id="txtRemitente"
+                                           promptText="Nombre del remitente"
+                                           HBox.hgrow="ALWAYS"/>
+
+                                <TextField fx:id="txtDniRemitente"
+                                           promptText="DNI"
+                                           prefWidth="120"/>
+
+                            </children>
+
+                        </HBox>
+
+                    </content>
+
+                </TitledPane>
+
+                <TitledPane text="DATOS DEL DESTINATARIO"
+                            expanded="true">
+
+                    <content>
+
+                        <HBox spacing="10">
+
+                            <children>
+
+                                <TextField fx:id="txtDestinatario"
+                                           promptText="Nombre destinatario"
+                                           HBox.hgrow="ALWAYS"/>
+
+                                <TextField fx:id="txtDniDestinatario"
+                                           promptText="DNI"
+                                           prefWidth="120"/>
+
+                            </children>
+
+                        </HBox>
+
+                    </content>
+
+                </TitledPane>
+
+                <TitledPane text="DATOS DEL ENVÍO"
+                            expanded="true">
+
+                    <content>
+
+                        <VBox spacing="10">
+
+                            <children>
+
+                                <HBox spacing="10">
+
+                                    <children>
+
+                                        <TextField fx:id="txtOrigen"
+                                                   promptText="Origen"
+                                                   HBox.hgrow="ALWAYS"/>
+
+                                        <TextField fx:id="txtDestino"
+                                                   promptText="Destino"
+                                                   HBox.hgrow="ALWAYS"/>
+
+                                    </children>
+
+                                </HBox>
+
+                                <TextArea fx:id="txtDescripcion"
+                                          prefHeight="90"
+                                          promptText="Descripción"/>
+
+                                <HBox spacing="10">
+
+                                    <children>
+
+                                        <TextField fx:id="txtPeso"
+                                                   promptText="Peso"
+                                                   onKeyReleased="#calcularPrecio"/>
+
+                                        <TextField fx:id="txtPrecio"
+                                                   editable="false"
+                                                   promptText="Precio"/>
+
+                                    </children>
+
+                                </HBox>
+
+                                <Label text="Fecha del envío"/>
+
+                                <TextField fx:id="txtFecha"
+                                           editable="false"/>
+                                <Label text="PIN de Recojo"/>
+
+                                <TextField fx:id="txtPin"
+                                           editable="false"/>
+
+                                <ComboBox fx:id="cbEstado"
+                                          promptText="Seleccione estado"
+                                          prefWidth="250"/>
+
+                            </children>
+
+                        </VBox>
+
+                    </content>
+
+                </TitledPane>
+
+                <TitledPane text="DATOS DEL TRANSPORTE"
+                            expanded="true">
+
+                    <content>
+
+                        <HBox spacing="10">
+
+                            <children>
+
+                                <ComboBox fx:id="cbVehiculo"
+                                          promptText="Vehículo"
+                                          prefWidth="200"/>
+
+                                <TextField fx:id="txtPlaca"
+                                           promptText="Ejemplo: ABC-123"
+                                           prefWidth="180"/>
+
+                            </children>
+
+                        </HBox>
+
+                    </content>
+
+                </TitledPane>
+
+                <HBox spacing="10">
+
+                    <children>
+
+                        <Button text="💾 Guardar"
+                                onAction="#guardar"
+                                style="-fx-background-color:#28a745;
+               -fx-text-fill:white;
+               -fx-font-weight:bold;" />
+
+                        <Button text="❌ Cancelar"
+                                onAction="#cancelar"
+                                style="-fx-background-color:#dc3545;
+               -fx-text-fill:white;
+               -fx-font-weight:bold;" />
+
+                    </children>
+
+                </HBox>
+
+            </children>
+
+        </VBox>
+
+    </children>
+
+</AnchorPane>

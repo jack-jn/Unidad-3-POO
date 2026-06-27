@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="pe.edu.upeu.controller.ClienteController"
+            style="-fx-background-color:#F8FAFC;">
+
+    <children>
+
+        <VBox spacing="15"
+              AnchorPane.topAnchor="20"
+              AnchorPane.leftAnchor="20"
+              AnchorPane.rightAnchor="20"
+              AnchorPane.bottomAnchor="20">
+
+            <!-- TÍTULO -->
+            <Label text="GESTIÓN DE CLIENTES"
+                   style="-fx-font-size:28px;
+                          -fx-font-weight:bold;
+                          -fx-text-fill:#2563EB;" />
+
+            <!-- BOTONES -->
+            <HBox spacing="10">
+
+                <Button text="➕ Nuevo Cliente"
+                        onAction="#nuevoCliente"
+                        style="-fx-background-color:#22C55E;
+                               -fx-text-fill:white;
+                               -fx-font-weight:bold;" />
+
+                <Button text="✏ Editar"
+                        onAction="#editarCliente"
+                        style="-fx-background-color:#F59E0B;
+               -fx-text-fill:white;
+               -fx-font-weight:bold;" />
+
+                <Button text="🗑 Eliminar"
+                        onAction="#eliminarCliente"
+                        style="-fx-background-color:#EF4444;
+               -fx-text-fill:white;
+               -fx-font-weight:bold;" />
+
+                <Button text="📋 Historial"
+                        onAction="#verHistorial"
+                        style="-fx-background-color:#2563EB;
+               -fx-text-fill:white;
+               -fx-font-weight:bold;" />
+
+            </HBox>
+
+            <!-- BUSCADOR -->
+            <HBox spacing="10">
+
+                <TextField fx:id="txtBuscar"
+                           promptText="Buscar cliente por nombre o DNI"
+                           prefWidth="300"/>
+
+                <Button text="🔍 Buscar"/>
+
+            </HBox>
+
+            <!-- TABLA -->
+            <TableView fx:id="tablaClientes"
+                       VBox.vgrow="ALWAYS">
+
+                <columns>
+
+                    <TableColumn fx:id="colCodigo"
+                                 text="Código"
+                                 prefWidth="120"/>
+
+                    <TableColumn fx:id="colNombre"
+                                 text="Cliente"
+                                 prefWidth="220"/>
+
+                    <TableColumn fx:id="colDni"
+                                 text="DNI"
+                                 prefWidth="120"/>
+
+                    <TableColumn fx:id="colCelular"
+                                 text="Celular"
+                                 prefWidth="120"/>
+
+                    <TableColumn fx:id="colCorreo"
+                                 text="Correo"
+                                 prefWidth="220"/>
+
+                    <TableColumn fx:id="colFecha"
+                                 text="Fecha Registro"
+                                 prefWidth="150"/>
+
+                </columns>
+
+            </TableView>
+
+        </VBox>
+
+    </children>
+
+</AnchorPane>
